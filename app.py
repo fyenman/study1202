@@ -3,7 +3,7 @@ import streamlit as st
 import plotly.express as px
 
 #데이터 읽기
-df = pd.read_csv("/content/drive/MyDrive/26-1130 learn/analysis_result.csv", index_col=0)
+df = pd.read_csv("analysis_result.csv", index_col=0)
 df["측정시각"] = pd.to_datetime(df["측정시각"])
 
 #제목과 설명 :st.title() :st.write()
